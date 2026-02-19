@@ -1,11 +1,19 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Layout from "../layouts/Layout.astro";
+import HeroSection from "../components/HeroSection.astro";
+import AboutSection from "../components/AboutSection.astro";
+import LoreSection from "../components/LoreSection.astro";
+import GallerySection from "../components/GallerySection.svelte";
+import QuotesSection from "../components/QuotesSection.svelte";
 ---
 
-<Layout>
-	<Welcome />
+<Layout
+	title="Columbina Hyposelenia — Moon Goddess of Nod-Krai | Genshin Impact Fan Site"
+	description="A fan tribute to Columbina Hyposelenia — the Trilune Goddess, former Third Fatui Harbinger, and Moon Maiden of Nod-Krai."
+>
+	<HeroSection />
+	<AboutSection />
+	<LoreSection />
+	<GallerySection client:load />
+	<QuotesSection client:load />
 </Layout>

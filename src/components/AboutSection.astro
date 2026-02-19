@@ -1,0 +1,371 @@
+---
+// AboutSection.astro — lore-accurate Columbina info
+---
+
+<section class="about section-padding" id="about">
+    <div class="container">
+        <div class="about-layout">
+            <div class="about-image-col" data-animate>
+                <div class="about-image-wrap">
+                    <!--
+            🖼️ Place image at: public/images/columbina-about.png
+          -->
+                    <img
+                        src="/images/columbina.jfif"
+                        alt="Columbina portrait"
+                        class="about-img"
+                        loading="lazy"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"
+                    />
+                    <div class="image-placeholder">
+                        <span
+                            style="font-size:2rem;color:var(--accent-blue);opacity:0.2"
+                            >✦</span
+                        >
+                        <p>
+                            Place image at<br /><code
+                                >/public/images/columbina-about.png</code
+                            >
+                        </p>
+                    </div>
+                    <div class="img-tag">
+                        <span>Moon Goddess of Nod-Krai</span>
+                    </div>
+                </div>
+
+                <div class="info-card glass-card">
+                    <h3 class="info-card-title">Character Info</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span class="info-key">Full Name</span>
+                            <span class="info-val">Columbina Hyposelenia</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Aliases</span>
+                            <span class="info-val">Damselette · Kuutar</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Fatui Rank</span>
+                            <span class="info-val">Third (III)</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Element</span>
+                            <span class="info-val">Hydro</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Weapon</span>
+                            <span class="info-val">Catalyst</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Nation</span>
+                            <span class="info-val">Nod-Krai</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Title</span>
+                            <span class="info-val">Trilune Goddess</span>
+                        </li>
+                        <li>
+                            <span class="info-key">Version</span>
+                            <span class="info-val">Luna IV (5★)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="about-text-col">
+                <p class="section-eyebrow" data-animate>✦ &nbsp; About Her</p>
+                <h2 class="section-title" data-animate>
+                    Kuutar, the Damselette
+                </h2>
+
+                <div class="about-content" data-animate>
+                    <p>
+                        Columbina Hyposelenia is a playable <strong
+                            >Hydro</strong
+                        > character who wields a Catalyst. Known as <em
+                            >Kuutar</em
+                        > to the Frostmoon Scions of Nod-Krai and formerly as
+                        <em>The Damselette</em> — Third of the Eleven Fatui Harbingers
+                        — she is an artificial lifeform born into an unkind world,
+                        cast into solitude from the moment of her creation.
+                    </p>
+                    <p>
+                        Her outfit, <em>Moonweave Gossamer</em>, is a weightless
+                        raiment crafted from Frostmoon Scion fabrics threaded
+                        with moonlight. She wears a flowing white and
+                        indigo-blue dress with large shawl-like panels, a ribbon
+                        bow, and a blue crescent-shaped gem on her chest — a
+                        reflection of her identity as the Moon Goddess.
+                    </p>
+                    <p>
+                        Once a wanderer of looping paths and fading memories,
+                        she found her name through the bonds she forged with the
+                        Traveler, Arlecchino, and Sandrone. As the Harbingers
+                        are ranked by power, her position as Third — above even
+                        Tartaglia — speaks to a strength rivaling that of the
+                        Archons themselves.
+                    </p>
+                </div>
+
+                <div class="traits-grid" data-animate>
+                    <div class="trait-card glass-card">
+                        <span class="trait-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                width="24"
+                                height="24"
+                            >
+                                <path
+                                    d="M12 2 C12 2, 3 9, 3 15 C3 19.42, 7.03 22, 12 22 C16.97 22, 21 19.42, 21 15 C21 9, 12 2 12 2Z"
+                                    stroke="currentColor"
+                                    stroke-width="1.2"
+                                    fill="rgba(78,168,222,0.15)"></path>
+                            </svg>
+                        </span>
+                        <h4>Hydro Catalyst</h4>
+                        <p>
+                            Masters lunar tides and moonlit waters as a 5-star
+                            Hydro support.
+                        </p>
+                    </div>
+                    <div class="trait-card glass-card">
+                        <span class="trait-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                width="24"
+                                height="24"
+                            >
+                                <circle
+                                    cx="12"
+                                    cy="12"
+                                    r="9"
+                                    stroke="currentColor"
+                                    stroke-width="1.2"
+                                    fill="none"></circle>
+                                <path
+                                    d="M12 3 C9 3, 5 7, 5 12 C5 17, 9 21, 12 21 C10 19, 8 16, 8 12 C8 8, 10 5, 12 3Z"
+                                    fill="currentColor"
+                                    opacity="0.7"></path>
+                            </svg>
+                        </span>
+                        <h4>Moon Goddess</h4>
+                        <p>
+                            Trilune Goddess of Nod-Krai, worshipped by the
+                            Frostmoon Scions for 500 years.
+                        </p>
+                    </div>
+                    <div class="trait-card glass-card">
+                        <span class="trait-icon">
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                width="24"
+                                height="24"
+                            >
+                                <path
+                                    d="M12 3 L14.5 9 L21 9 L16 13.5 L18 20 L12 16 L6 20 L8 13.5 L3 9 L9.5 9 Z"
+                                    stroke="currentColor"
+                                    stroke-width="1.2"
+                                    fill="rgba(78,168,222,0.15)"></path>
+                            </svg>
+                        </span>
+                        <h4>Devoted Heart</h4>
+                        <p>
+                            She chose to remain in Teyvat for the friends who
+                            gave her a name to call her own.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .about-layout {
+        display: grid;
+        grid-template-columns: 400px 1fr;
+        gap: 5rem;
+        align-items: start;
+    }
+    @media (max-width: 1024px) {
+        .about-layout {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+    }
+
+    .about-image-col {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .about-image-wrap {
+        position: relative;
+        min-height: 150px;
+    }
+
+    .about-img {
+        width: 100%;
+        height: auto;
+        max-height: 520px;
+        object-fit: cover;
+        object-position: top;
+        border: 1px solid var(--border-color);
+        display: block;
+    }
+
+    .image-placeholder {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.8rem;
+        min-height: 300px;
+        border: 1px dashed var(--border-color);
+        color: var(--text-muted);
+        text-align: center;
+        padding: 2rem;
+        font-size: 0.8rem;
+    }
+
+    .image-placeholder code {
+        font-size: 0.72rem;
+        color: var(--accent-indigo);
+    }
+
+    .img-tag {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        background: var(--bg-card);
+        backdrop-filter: blur(12px);
+        border: 1px solid var(--border-color);
+        padding: 0.4em 1em;
+        font-family: var(--font-display);
+        font-size: 0.55rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--accent-blue);
+    }
+
+    .info-card {
+        padding: 1.5rem;
+    }
+
+    .info-card-title {
+        font-family: var(--font-display);
+        font-size: 0.65rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--accent-blue);
+        margin-bottom: 1rem;
+        padding-bottom: 0.8rem;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .info-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .info-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.9rem;
+        padding-bottom: 0.4rem;
+        border-bottom: 1px solid rgba(78, 168, 222, 0.06);
+    }
+
+    .info-key {
+        font-family: var(--font-display);
+        font-size: 0.6rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+    }
+
+    .info-val {
+        color: var(--text-primary);
+        font-weight: 300;
+    }
+
+    .section-eyebrow {
+        font-family: var(--font-display);
+        font-size: 0.6rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--accent-blue);
+        margin-bottom: 0.8rem;
+        display: block;
+    }
+
+    .section-title {
+        font-size: clamp(1.8rem, 4vw, 3rem);
+        margin-bottom: 2rem;
+    }
+
+    .about-content {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        margin-bottom: 2.5rem;
+    }
+    .about-content p {
+        font-size: 1.05rem;
+        line-height: 1.9;
+    }
+    .about-content strong {
+        color: var(--accent-blue);
+        font-weight: 400;
+    }
+
+    .traits-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+    @media (max-width: 600px) {
+        .traits-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .trait-card {
+        padding: 1.3rem;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .trait-icon {
+        color: var(--accent-blue);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0.2rem;
+    }
+
+    .trait-card h4 {
+        font-family: var(--font-display);
+        font-size: 0.68rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--text-heading);
+        font-weight: 400;
+    }
+
+    .trait-card p {
+        font-size: 0.82rem;
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+</style>
